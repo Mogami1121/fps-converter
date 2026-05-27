@@ -1,0 +1,30 @@
+# Runtime artifacts
+last_run.log
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Video files accidentally placed here
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
